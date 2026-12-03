@@ -1,13 +1,12 @@
-
+<p align="center">
+  <img src="./bannergithub.png"
+       alt="MG Digital Works — Where imagination meets technology"
+       width="100%" />
+</p>
 <div align="center">
 
-# MG DIGITAL WORKS
-
-### Where imagination meets technology.
 
 **INDEPENDENT CREATIVE DIGITAL STUDIO**
-
-`DESIGN` · `DEVELOPMENT` · `AI & INNOVATION`
 
 <br>
 
